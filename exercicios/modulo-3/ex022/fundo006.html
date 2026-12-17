@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Imagem du Fundo</title>
+    <title>Fundo fixo de tela</title>
     <style>
         body {
             height: 100vh;
@@ -11,12 +11,22 @@
             background-image: url('imagens/wallpaper002.jpg');
             background-position: center center;
             background-repeat: no-repeat;
-            background-size: cover ;
+            background-size: cover;
+            background-attachment: fixed;
+
+            /*
+             Shorthand - Background 
+                color > image > position > repeat > [size - não está funcionando] > attachment
+            
+
+            background: black url('imagens/wallpaper002.jpg') center center no-repeat fixed;
+            background-size: cover;
+            */
         }
 
         main {
             background-color: white;
-            width: 400px;
+            max-width: 400px;
             padding: 10px;
             margin: auto;
             border: 1px solid black;
@@ -28,6 +38,9 @@
     <main>
         <h1>Teste de Imagem de Fundo</h1>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quos unde soluta corporis porro nihil sint, vero necessitatibus assumenda! Minus iure dignissimos corrupti excepturi corporis saepe, placeat error dicta illo. Lorem ipsum dolor, sit amet consectetur adipisicing elit. A quaerat necessitatibus at laudantium reprehenderit vel molestiae delectus voluptatem. Laborum nihil dolor aliquam sit id beatae unde fugiat itaque voluptatum laudantium. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum amet consectetur optio. Adipisci asperiores exercitationem iste quasi? Deserunt rem quis, eos doloribus distinctio laboriosam fuga odit a culpa vitae temporibus?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quos unde soluta corporis porro nihil sint, vero necessitatibus assumenda! Minus iure dignissimos corrupti excepturi corporis saepe, placeat error dicta illo. Lorem ipsum dolor, sit amet consectetur adipisicing elit. A quaerat necessitatibus at laudantium reprehenderit vel molestiae delectus voluptatem. Laborum nihil dolor aliquam sit id beatae unde fugiat itaque voluptatum laudantium. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum amet consectetur optio. Adipisci asperiores exercitationem iste quasi? Deserunt rem quis, eos doloribus distinctio laboriosam fuga odit a culpa vitae temporibus?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quos unde soluta corporis porro nihil sint, vero necessitatibus assumenda! Minus iure dignissimos corrupti excepturi corporis saepe, placeat error dicta illo. Lorem ipsum dolor, sit amet consectetur adipisicing elit. A quaerat necessitatibus at laudantium reprehenderit vel molestiae delectus voluptatem. Laborum nihil dolor aliquam sit id beatae unde fugiat itaque voluptatum laudantium. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum amet consectetur optio. Adipisci asperiores exercitationem iste quasi? Deserunt rem quis, eos doloribus distinctio laboriosam fuga odit a culpa vitae temporibus?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quos unde soluta corporis porro nihil sint, vero necessitatibus assumenda! Minus iure dignissimos corrupti excepturi corporis saepe, placeat error dicta illo. Lorem ipsum dolor, sit amet consectetur adipisicing elit. A quaerat necessitatibus at laudantium reprehenderit vel molestiae delectus voluptatem. Laborum nihil dolor aliquam sit id beatae unde fugiat itaque voluptatum laudantium. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum amet consectetur optio. Adipisci asperiores exercitationem iste quasi? Deserunt rem quis, eos doloribus distinctio laboriosam fuga odit a culpa vitae temporibus?</p><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quos unde soluta corporis porro nihil sint, vero necessitatibus assumenda! Minus iure dignissimos corrupti excepturi corporis saepe, placeat error dicta illo. Lorem ipsum dolor, sit amet consectetur adipisicing elit. A quaerat necessitatibus at laudantium reprehenderit vel molestiae delectus voluptatem. Laborum nihil dolor aliquam sit id beatae unde fugiat itaque voluptatum laudantium. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum amet consectetur optio. Adipisci asperiores exercitationem iste quasi? Deserunt rem quis, eos doloribus distinctio laboriosam fuga odit a culpa vitae temporibus?</p>
     </main>
     
 </body>
